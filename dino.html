@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100%;
+      height: 100dvh;
+      overflow: hidden;
+      display: grid;
+      place-items: center;
+    }
+    #game {
+      width: min(100vw, 100dvh * (16 / 9));
+      aspect-ratio: 16 / 9;
+      display: block;
+    }
+  </style>
+  <title>恐竜ジャンプゲーム</title>
+</head>
+<body>
+  <canvas width="800px" height="450px" id="canvas"></canvas>
+  <script src="dinoGame.js"></script>
+</body>
+</html>
